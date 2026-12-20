@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #123a4d; height: 100%; }
+body {
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  display: grid; place-items: center; overflow: hidden;
+}
+#wrap { position: relative; width: min(100vw, calc(100vh * 1.6)); }
+canvas {
+  display: block; width: 100%; height: auto; background: #ffe3b3;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, .45);
+}
+#test-result {
+  position: absolute; left: 12px; bottom: 12px; max-width: 92%;
+  background: rgba(8, 32, 48, .92); color: #d9fbff; padding: 10px 14px;
+  border-radius: 10px; font: 14px/1.5 ui-monospace, Menlo, monospace;
+  white-space: pre-wrap;
+}
